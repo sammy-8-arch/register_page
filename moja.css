@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    --primary:#eb7d24;
+}
+body{
+    background-color:color-mix(in srgb, chocolate 70%, white 30%);
+    font-family: "Inter", sans-serif;
+    font-size: 400;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+.all{
+    width: 550px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #eb7d24;
+    gap: 0.1em;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.all >*{
+    flex:1;
+}
+.left{
+    background-color: gold;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.left>div{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-size: 18px;
+}
+.left > div >button{
+    color:red;
+    font-weight: 700;
+    background-color: transparent;
+    border: 2px solid white;
+    width:fit-content;
+    padding:5px 12px;
+    border-radius: 5px;
+}
+.left h2{
+    font-size: 30px;
+}
+.left > div > p{
+    font-size: 18px;
+}
+.right{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    background-color: var(--primary);
+    padding:2px;
+}
+.right >div >h4{
+    font-size: 16px;
+    font-weight: 600;
+}
+.right button{
+    font-weight: 700;
+    width: 100%;
+    border: none;
+    text-transform: uppercase;
+    font-size: 20px;
+    color: white;
+    padding:5px 12px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, blue, black); 
+}
+.right p{
+   font-size: 15px; 
+   text-align: center;
+}
+.right >div >h3{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+}
+.input-group input{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    width: 90%;
+    /*border: 2px solid black;unaweza color mix bado*/
+}
+.socials{
+    display: flex;
+    justify-content: center;
+    gap:0.8rem;
+    align-items: center;
+}
+.socials >div{
+    border: 2px solid white;
+    padding: 2px 6px;
+    border-radius: 5px;
+}
